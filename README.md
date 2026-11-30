@@ -71,7 +71,7 @@ npm run build:exe
 
 由于便携版 `.exe` 体积超过 GitHub 单文件 100 MB 限制，本项目通过 `.github/workflows/build-windows.yml` 在 GitHub Actions（`windows-latest` + Node 24）自动完成测试与打包：
 
-1. **自动构建产物（Artifact）**：每次推送到 `main`、发起 Pull Request，或在 GitHub 仓库的 **Actions → Build Windows Desktop App** 页面点击 **Run workflow** 手动触发时，流水线都会运行 `npm ci`、`npm test`、`npm run build`、`npm run build:exe`，并将 `release/*portable*.exe` 上传为 Workflow Artifact 供直接下载。
+1. **自动构建产物（Artifact）**：每次推送到 `main`、发起 Pull Request，或在 GitHub 仓库的 **Actions → Build Windows Desktop App** 页面点击 **Run workflow** 手动触发时，流水线都会运行 `npm install`、`npm test`、`npm run build`、`npm run build:exe`，并将 `release/*portable*.exe` 上传为 Workflow Artifact 供直接下载。
 2. **自动发布 Release**：当推送 `v*` 格式的版本标签时，流水线会自动创建对应的 GitHub Release 并附带 Windows 便携版 `.exe`：
 
 ```bash
