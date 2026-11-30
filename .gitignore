@@ -1,0 +1,37 @@
+# Dependencies
+node_modules/
+
+# Build & packaging outputs
+dist/
+release/
+build/icon.ico
+build/icon.png
+
+# Vite & tool caches
+.vite/
+*.tsbuildinfo
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment & local secrets
+.env
+.env.*
+
+# Test outputs, generated fixtures & screenshots
+tests/e2e/fixtures/
+tests/e2e/screenshots/
+test-results/
+playwright-report/
+*.epub
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
