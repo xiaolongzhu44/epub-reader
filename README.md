@@ -2,9 +2,9 @@
 
 > [!TIP]
 > **Windows 独立便携版直接下载（无需安装 / 无需构建环境）：**
-> - **直接下载 `.exe`：** [EPUB-Reader-0.1.0-portable.exe](https://github.com/xiaolongzhu44/epub-reader/releases/download/v0.1.0/EPUB-Reader-0.1.0-portable.exe)（Windows x64，`105.71 MiB` / `110,840,591` bytes）
+> - **直接下载 `.exe`：** [EPUB-Reader-0.1.0-portable.exe](https://github.com/xiaolongzhu44/epub-reader/releases/download/v0.1.0/EPUB-Reader-0.1.0-portable.exe)（Windows x64，`105.71 MiB` / `110,840,209` bytes）
 > - **Releases 页面：** [v0.1.0 Release](https://github.com/xiaolongzhu44/epub-reader/releases/tag/v0.1.0) · [全部版本 (Releases)](https://github.com/xiaolongzhu44/epub-reader/releases)
-> - **SHA256：** `5B84558B986CA9AA0F3C55512BDBE63C7D8B44A471BDC27C25FAF9BEE05A9BC6`
+> - **SHA256：** `5AD70B8090E516E24E0352257F803F0B1A4D292EFEBF61D0E6F38AA167BCD6E3`
 
 一款支持 **Web 端** 与 **Windows 桌面端（Electron）** 的轻量现代 EPUB 2 / EPUB 3 阅读器，主打全量元数据解析、无目录自动补齐、沉浸式阅读体验与本地持久化笔记管理。
 
